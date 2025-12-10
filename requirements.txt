@@ -1,0 +1,14 @@
+streamlit
+streamlit-option-menu
+google-generativeai
+pandas
+python-dotenv
+pypdf
+python-pptx
+fpdf
+python-docx
+yt-dlp
+requests
+Pillow
+qrcode
+watchdog
